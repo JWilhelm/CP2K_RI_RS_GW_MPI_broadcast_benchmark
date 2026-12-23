@@ -1,0 +1,19 @@
+srun: warning: can't honor --ntasks-per-node set to 6 which doesn't match the requested tasks 24 and -mpack, which forces min number of nodes to 1
+[1798058974.944731] [lcn1306:1491500:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x152923f9c110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798058974.944769] [lcn1306:1491500:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x152923f9c110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798058974.944780] [lcn1306:1491501:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x149f5067f3d0, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798058974.944840] [lcn1306:1491501:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x149f5067f3d0 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798058974.944765] [lcn1306:1491503:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x14ef12952110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798058974.944820] [lcn1306:1491503:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x14ef12952110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+MPI Error in NBC subrequest 0x17b7188 : 17
+NBC_Progress: an error 17 was found during schedule 0x1b9e7970 at row-offset 0 - aborting the schedule
+
+[1798058974.944736] [lcn1306:1491505:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x1481cfd67110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798058974.944794] [lcn1306:1491505:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x1481cfd67110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798058974.944867] [lcn1306:1491502:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x14e1b6ab2110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798058974.944923] [lcn1306:1491502:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x14e1b6ab2110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+MPI Error in NBC subrequest 0x214cf88 : 17
+NBC_Progress: an error 17 was found during schedule 0xf167580 at row-offset 0 - aborting the schedule
+
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-23T22:25:29.453] error: *** STEP 5005933.0 ON lcn1304 CANCELLED AT 2026-12-23T22:25:29 DUE to SIGNAL Terminated ***

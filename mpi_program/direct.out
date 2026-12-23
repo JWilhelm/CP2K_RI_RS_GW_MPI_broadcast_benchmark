@@ -1,0 +1,53 @@
+srun: warning: can't honor --ntasks-per-node set to 6 which doesn't match the requested tasks 24 and -mpack, which forces min number of nodes to 1
+srun: Step created for StepId=5006701.1
+direct matrices    1  seconds     0.6
+0: mlx5_0: pd 17 cq 1406 qp 698 cm_id 0 mr 18596 ctx 20 srq 8 
+VmPin:	  613360 kB
+direct matrices   50  seconds    65.2
+0: mlx5_0: pd 17 cq 1406 qp 698 cm_id 0 mr 921764 ctx 20 srq 8 
+VmPin:	10844624 kB
+direct matrices  100  seconds   131.6
+0: mlx5_0: pd 17 cq 1406 qp 698 cm_id 0 mr 1843364 ctx 20 srq 8 
+VmPin:	21284552 kB
+direct matrices  150  seconds   201.8
+0: mlx5_0: pd 17 cq 1406 qp 698 cm_id 0 mr 2764964 ctx 20 srq 8 
+VmPin:	31724488 kB
+direct matrices  200  seconds   279.3
+0: mlx5_0: pd 17 cq 1406 qp 698 cm_id 0 mr 3686564 ctx 20 srq 8 
+VmPin:	42164416 kB
+[1798062701.031526] [lcn1304:4043307:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x14aa02915150, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798062701.031557] [lcn1304:4043307:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x14aa02915150 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798062701.031520] [lcn1304:4043308:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x1511060e3150, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798062701.031557] [lcn1304:4043308:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x1511060e3150 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798062701.031568] [lcn1304:4043303:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x148496925150, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798062701.031600] [lcn1304:4043303:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x148496925150 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+MPI Error in NBC subrequest 0x2dfdec8 : 17
+NBC_Progress: an error 17 was found during schedule 0xd25e970 at row-offset 0 - aborting the schedule
+
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-23T22:53:44.528] error: *** STEP 5006701.1 ON lcn1304 CANCELLED AT 2026-12-23T22:53:44 DUE to SIGNAL Killed ***
+srun: error: lcn1310: task 20: Killed
+srun: Terminating StepId=5006701.1
+srun: error: lcn1306: task 8: Killed
+srun: error: lcn1304: task 1: Killed
+[2026-12-23T22:54:00.419] error:  mpi/pmix_v4: _errhandler: lcn1310 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.5006701.1:20]
+srun: error: lcn1304: task 0: Killed
+srun: error: lcn1306: task 6: Killed
+srun: error: lcn1309: task 13: Killed
+srun: error: lcn1304: task 2: Killed
+srun: error: lcn1306: task 7: Killed
+srun: error: lcn1304: task 5: Killed
+srun: error: lcn1306: task 11: Killed
+srun: error: lcn1306: task 9: Killed
+srun: error: lcn1304: tasks 3-4: Killed
+srun: error: lcn1306: task 10: Killed
+srun: error: lcn1310: task 18: Killed
+srun: error: lcn1309: task 12: Killed
+srun: error: lcn1310: task 19: Killed
+srun: error: lcn1309: task 14: Killed
+srun: error: lcn1310: task 23: Killed
+srun: error: lcn1309: task 17: Killed
+srun: error: lcn1310: tasks 21-22: Killed
+srun: error: lcn1309: tasks 15-16: Killed

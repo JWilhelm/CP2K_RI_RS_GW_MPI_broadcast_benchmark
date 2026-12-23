@@ -1,0 +1,23 @@
+srun: warning: can't honor --ntasks-per-node set to 6 which doesn't match the requested tasks 24 and -mpack, which forces min number of nodes to 1
+[1798056327.586169] [lcn1315:3924388:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x14e3969c6110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798056327.586221] [lcn1315:3924388:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x14e3969c6110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798056327.586274] [lcn1315:3924383:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x14d267a04110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798056327.586309] [lcn1315:3924383:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x14d267a04110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798056327.586234] [lcn1315:3924387:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x1535fdca0110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798056327.586282] [lcn1315:3924387:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x1535fdca0110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+[1798056327.586402] [lcn1315:3924385:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x1534e69fd110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798056327.586467] [lcn1315:3924385:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x1534e69fd110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+MPI Error in NBC subrequest 0x1d98f88 : 17
+NBC_Progress: an error 17 was found during schedule 0x16d8bcb0 at row-offset 0 - aborting the schedule
+
+[1798056327.586522] [lcn1315:3924384:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x14dea5cbc110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798056327.586574] [lcn1315:3924384:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x14dea5cbc110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+MPI Error in NBC subrequest 0x1a743c8 : 17
+NBC_Progress: an error 17 was found during schedule 0x15131c70 at row-offset 0 - aborting the schedule
+
+[1798056327.586717] [lcn1315:3924386:0]           ib_md.c:287  UCX  ERROR ibv_reg_mr(address=0x14965e482110, length=65536, access=0x10000f) failed: Cannot allocate memory
+[1798056327.586775] [lcn1315:3924386:0]          ucp_mm.c:76   UCX  ERROR failed to register address 0x14965e482110 (host) length 65536 on md[4]=mlx5_0: Input/output error (md supports: host)
+MPI Error in NBC subrequest 0x1eeb648 : 17
+NBC_Progress: an error 17 was found during schedule 0x1d5e9510 at row-offset 0 - aborting the schedule
+
+[2026-12-23T21:12:34.594] error: *** STEP 5004976.0 ON lcn1313 CANCELLED AT 2026-12-23T21:12:34 DUE to SIGNAL Terminated ***
